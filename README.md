@@ -1,68 +1,74 @@
 # Hi, I'm Rashica 👋
 
-## 👩‍💻 Aspiring Manual QA Engineer (Future SDET)
+## 👩‍💻 QE Professional Transitioning to SDET
 
-I am currently preparing for **Manual QA roles** by building real-world testing projects and strengthening my testing fundamentals.
-
-I aim to transition into an **SDET role** in the coming months by adding automation and API testing skills.
+I bring **5 years of experience in quality evaluation and QA** and I'm now moving into **SDET / QA Automation**, building the engineering skills to design, code and maintain test automation frameworks.
 
 ---
 
-## 🧪 What I’m Doing
+## 🚀 What I'm Working On
 
-* Writing structured test cases for real applications
-* Practicing functional and exploratory testing
-* Understanding real-world bug scenarios
-* Building hands-on QA projects
+* Learning **Core Java** and applying it to test automation
+* Building **UI + API hybrid automation frameworks** with Playwright / Selenium, TestNG and Maven
+* Automating **REST API tests** and validating responses
+* Practicing **SQL** for backend state validation after UI actions
+* Setting up **CI/CD pipelines** with parallel execution and published reports
+* Experimenting with **AI-assisted testing** (LLM-generated tests, self-healing locators)
 
 ---
 
 ## 🛠 Skills & Tools
 
-### Testing
-
-* Manual Testing
-* Test Case Design
-* Bug Life Cycle
+### Testing Foundations
+* Test Case Design (positive, negative, edge cases)
 * Functional, Regression & Smoke Testing
+* Exploratory Testing & Bug Life Cycle
 * SDLC & STLC
 
-### Tools
-
-* Microsoft Excel
-* Git & GitHub
-
-### Learning Next
-
-* Selenium WebDriver (Java)
-* TestNG & Maven
-* REST API Testing (Postman)
+### Automation & Engineering
+* **Languages:** Java, SQL
+* **UI Automation:** Playwright, Selenium WebDriver
+* **Frameworks & Build:** TestNG, Maven
+* **API Testing:** REST Assured, Playwright API testing, Postman
+* **Reporting:** Allure / Extent Reports
+* **CI/CD:** GitHub Actions
+* **Version Control:** Git & GitHub
 
 ---
 
 ## 📂 Projects
 
-🔹 **Login System Testing**
+### 🔹 E-commerce UI + API Hybrid Framework
+End-to-end automation of a public demo e-commerce site (SauceDemo / automationexercise.com) combining UI and API testing.
+* UI flows: login, cart and checkout, automated with Playwright (or Selenium + TestNG)
+* API tests for the same flows using REST Assured / Playwright against a public API
+* Page Object Model with data-driven tests via CSV/JSON
+* Extent / Allure reporting
+* **Tech:** Java, Playwright/Selenium, TestNG, REST Assured, Maven
+* 🔗 *[Add repo link]*
 
-* Test cases for login functionality
-* Covered positive, negative & edge cases
-* Input validation & error handling
+### 🔹 CI/CD-Integrated Framework with Parallel Execution
+A framework built from scratch with a layered architecture (config / pages / tests / utils).
+* ThreadLocal-based parallel execution
+* Retry-on-failure logic for flaky tests
+* GitHub Actions pipeline running on every push, with HTML/Allure reports published as artifacts
+* Database layer that validates backend state via SQL after UI actions (e.g., order placed in UI, row verified in DB)
+* **Tech:** Java, Playwright/Selenium, TestNG, Maven, SQL, GitHub Actions
+* 🔗 *[Add repo link]*
 
-🔹 **E-commerce Testing – SauceDemo**
-
-* End-to-end testing of login, cart & checkout
-* Product sorting and UI validation
-
-🔹 **API Testing**
-
-* Basic API testing using Postman
-* Status code and response validation
+### 🔹 AI-Assisted Self-Healing Test Framework
+A Playwright/Selenium framework with an LLM layer for smarter, more resilient testing.
+* Generates test cases from a requirements doc or API spec
+* Self-healing locators: when a locator fails, an LLM suggests an alternative from the page DOM
+* Auto-summarizes failure logs into human-readable bug reports
+* **Tech:** Java, Playwright/Selenium, LLM API (OpenAI / Gemini / Claude)
+* 🔗 *[Add repo link]*
 
 ---
 
 ## 🎯 Career Goal
 
-To start as a **Manual QA Engineer** and grow into an **SDET** by combining testing expertise with automation skills.
+To move into an **SDET / QA Automation Engineer** role, combining my testing background with strong automation and coding skills to help teams ship reliable software faster.
 
 ---
 
@@ -72,4 +78,4 @@ To start as a **Manual QA Engineer** and grow into an **SDET** by combining test
 
 ---
 
-📌 This profile will be updated as I complete more QA projects.
+📌 *This profile is updated as I complete new automation projects.*
