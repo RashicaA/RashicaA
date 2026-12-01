@@ -2,67 +2,58 @@
 
 ## 👩‍💻 QE Professional Transitioning to SDET
 
-I bring **5 years of experience in quality evaluation and QA** and I'm now moving into **SDET / QA Automation**, building the engineering skills to design, code and maintain test automation frameworks.
+I've **5 years of experience in quality evaluation** and I'm now moving into **SDET / QA Automation**, building the engineering skills to design, code and maintain test automation frameworks.
 
 ---
 
 ## 🚀 What I'm Working On
 
-* Learning **Core Java** and applying it to test automation
-* Building **UI + API hybrid automation frameworks** with Playwright / Selenium, TestNG and Maven
-* Automating **REST API tests** and validating responses
-* Practicing **SQL** for backend state validation after UI actions
-* Setting up **CI/CD pipelines** with parallel execution and published reports
-* Experimenting with **AI-assisted testing** (LLM-generated tests, self-healing locators)
+* Building a **UI + API hybrid test automation framework** with Java, Selenium, TestNG and Maven
+* Applying **Page Object Model**, explicit waits, data-driven testing, logging and reporting
+* Adding **REST Assured** API tests alongside the UI tests
+* Next: **parallel execution, CI/CD pipelines and SQL validation**, then **AI-assisted test generation**
 
 ---
 
 ## 🛠 Skills & Tools
 
-### Testing Foundations
-* Test Case Design (positive, negative, edge cases)
-* Functional, Regression & Smoke Testing
-* Exploratory Testing & Bug Life Cycle
-* SDLC & STLC
+### Working knowledge
+* **Language:** Core Java (OOP, collections, exception handling)
+* **UI Automation:** Selenium WebDriver, Page Object Model
+* **Test Framework & Build:** TestNG, Maven
+* **Testing:** Test scenario design, defect reporting, 5 years in quality evaluation
+* **Tools:** Git & GitHub, Eclipse, Excel
 
-### Automation & Engineering
-* **Languages:** Java, SQL
-* **UI Automation:** Playwright, Selenium WebDriver
-* **Frameworks & Build:** TestNG, Maven
-* **API Testing:** REST Assured, Playwright API testing, Postman
-* **Reporting:** Allure / Extent Reports
-* **CI/CD:** GitHub Actions
-* **Version Control:** Git & GitHub
+### Currently adding
+* REST Assured (API automation), Log4j, Extent Reports
+* Jenkins / GitHub Actions (CI/CD), SQL
+* Jira, Playwright
 
 ---
 
 ## 📂 Projects
 
-### 🔹 E-commerce UI + API Hybrid Framework
-End-to-end automation of a public demo e-commerce site (SauceDemo / automationexercise.com) combining UI and API testing.
-* UI flows: login, cart and checkout, automated with Playwright (or Selenium + TestNG)
-* API tests for the same flows using REST Assured / Playwright against a public API
-* Page Object Model with data-driven tests via CSV/JSON
-* Extent / Allure reporting
-* **Tech:** Java, Playwright/Selenium, TestNG, REST Assured, Maven
-* 🔗 *[Add repo link]*
+### 🔹 1. E-commerce UI + API Hybrid Test Automation Framework  🚧 *In progress*
+End-to-end UI and API test automation for [automationexercise.com](https://automationexercise.com).
+* Page Object Model design with explicit waits and reusable base classes
+* Data-driven tests using JSON/CSV
+* Logging with Log4j and reporting with Extent Reports
+* API tests with REST Assured alongside the UI flows
+* **Tech:** Java, Selenium WebDriver, TestNG, Maven, REST Assured, Log4j, Extent Reports, Git
+* 🔗 [Repository](https://github.com/RashicaA/ecommerce-ui-api-hybrid-automation-framework)
 
-### 🔹 CI/CD-Integrated Framework with Parallel Execution
-A framework built from scratch with a layered architecture (config / pages / tests / utils).
-* ThreadLocal-based parallel execution
-* Retry-on-failure logic for flaky tests
-* GitHub Actions pipeline running on every push, with HTML/Allure reports published as artifacts
-* Database layer that validates backend state via SQL after UI actions (e.g., order placed in UI, row verified in DB)
-* **Tech:** Java, Playwright/Selenium, TestNG, Maven, SQL, GitHub Actions
-* 🔗 *[Add repo link]*
+### 🔹 2. CI/CD-Integrated Parallel Execution Framework  📅 *Up next*
+An upgrade of Project 1 focused on speed and reliability:
+* ThreadLocal WebDriver and TestNG parallel execution
+* Retry analyzer to handle flaky tests
+* Headless runs
+* Jenkins / GitHub Actions pipeline
+* Basic SQL/DB validation of backend state
 
-### 🔹 AI-Assisted Self-Healing Test Framework
-A Playwright/Selenium framework with an LLM layer for smarter, more resilient testing.
-* Generates test cases from a requirements doc or API spec
-* Self-healing locators: when a locator fails, an LLM suggests an alternative from the page DOM
-* Auto-summarizes failure logs into human-readable bug reports
-* **Tech:** Java, Playwright/Selenium, LLM API (OpenAI / Gemini / Claude)
-* 🔗 *[Add repo link]*
+### 🔹 3. AI-Assisted Test Case Generation & Failure Analysis  📅 *Planned*
+A small tool exploring where AI helps (and fails) in testing:
+* Sends a user story or requirement to an LLM API and gets back test cases
+* Summarizes failure logs from Project 2 test runs into readable reports
 
 ---
 
@@ -74,8 +65,8 @@ To move into an **SDET / QA Automation Engineer** role, combining my testing bac
 
 ## 📫 Connect with me
 
-💼 LinkedIn: https://www.linkedin.com/in/rashica-a-23142a251/
+💼 [LinkedIn](https://www.linkedin.com/in/rashica-a-23142a251/)
 
 ---
 
-📌 *This profile is updated as I complete new automation projects.*
+📌 *Updated as I complete each project.*
